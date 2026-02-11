@@ -54,6 +54,8 @@ Sou **Desenvolvedor Full Stack**, graduado em Engenharia da Computação, com fo
 Sistema web desenvolvido como **projeto de portfólio**, com foco em **boas práticas de back-end e integração full stack**.
 
 **Backend**
+https://github.com/Felipecunh/devtrack-api
+
 - API REST em **.NET (C#)** com **ASP.NET Core**
 - Autenticação stateless com **JWT**
 - CRUD completo de projetos e tarefas
@@ -61,6 +63,7 @@ Sistema web desenvolvido como **projeto de portfólio**, com foco em **boas prá
 - Documentação interativa via **Swagger**
 
 **Frontend**
+https://github.com/Felipecunh/devtrack-frontend
 - Interface desenvolvida em **React + JavaScript**
 - Consumo de API REST com **Axios**
 - Rotas protegidas e controle de autenticação
